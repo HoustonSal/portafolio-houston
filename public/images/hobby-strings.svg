@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sample guitar illustration">
+  <rect width="1200" height="800" fill="#eadcc8"/>
+  <rect x="548" y="70" width="104" height="420" fill="#1c1915"/>
+  <rect x="500" y="48" width="200" height="56" fill="#1c1915"/>
+  <circle cx="548" cy="76" r="10" fill="#c24d24"/>
+  <circle cx="652" cy="76" r="10" fill="#c24d24"/>
+  <ellipse cx="600" cy="560" rx="230" ry="180" fill="#1b4a3e"/>
+  <ellipse cx="600" cy="555" rx="160" ry="125" fill="#c24d24"/>
+  <circle cx="600" cy="545" r="46" fill="#efe6d6"/>
+  <circle cx="600" cy="545" r="16" fill="#1c1915"/>
+  <rect x="574" y="90" width="5" height="470" fill="#efe6d6"/>
+  <rect x="598" y="90" width="5" height="500" fill="#efe6d6"/>
+  <rect x="622" y="90" width="5" height="470" fill="#efe6d6"/>
+</svg>

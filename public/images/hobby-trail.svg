@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sample trail illustration">
+  <rect width="1200" height="800" fill="#f3e6d2"/>
+  <circle cx="220" cy="180" r="70" fill="#c24d24"/>
+  <path d="M0 620 C220 480 360 700 560 560 C760 420 860 520 1200 400 V800 H0 Z" fill="#1b4a3e"/>
+  <path d="M0 700 C260 600 420 760 700 640 C900 560 1000 620 1200 560 V800 H0 Z" fill="#1c1915"/>
+  <path d="M80 760 C240 680 300 720 460 660 C620 600 700 690 860 640" fill="none" stroke="#efe6d6" stroke-width="10"/>
+  <circle cx="860" cy="636" r="14" fill="#c24d24"/>
+</svg>
