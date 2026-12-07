@@ -36,6 +36,14 @@ const mono = localFont({
   display: "swap",
 });
 
+export const metadata: Metadata = {
+  title: {
+    default: `${profile.name} · ${profile.role}`,
+    template: `%s · ${profile.name}`,
+  },
+  description: profile.lede,
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
