@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sample signal illustration">
+  <rect width="1200" height="800" fill="#1b4a3e"/>
+  <circle cx="420" cy="420" r="280" fill="none" stroke="#efe6d6" stroke-width="18"/>
+  <circle cx="420" cy="420" r="190" fill="none" stroke="#c24d24" stroke-width="18"/>
+  <circle cx="420" cy="420" r="100" fill="#efe6d6"/>
+  <circle cx="420" cy="420" r="36" fill="#1c1915"/>
+  <rect x="760" y="140" width="320" height="18" fill="#efe6d6"/>
+  <rect x="760" y="190" width="240" height="18" fill="#c24d24"/>
+  <rect x="760" y="250" width="340" height="120" fill="#efe6d6"/>
+  <rect x="790" y="280" width="180" height="14" fill="#1c1915" opacity="0.35"/>
+  <rect x="790" y="310" width="120" height="14" fill="#1c1915" opacity="0.35"/>
+  <rect x="760" y="410" width="340" height="120" fill="#12382f"/>
+  <rect x="790" y="446" width="200" height="14" fill="#efe6d6"/>
+  <rect x="790" y="478" width="140" height="14" fill="#c24d24"/>
+</svg>

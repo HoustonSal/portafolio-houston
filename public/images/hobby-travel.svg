@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Travel illustration">
+  <rect width="1200" height="800" fill="#f3e6d2"/>
+  <circle cx="240" cy="190" r="72" fill="#c24d24"/>
+  <path d="M0 520 C180 430 320 560 520 470 C740 370 880 450 1200 340 V800 H0 Z" fill="#1b4a3e"/>
+  <path d="M0 640 C240 560 400 700 680 600 C900 520 1020 580 1200 520 V800 H0 Z" fill="#1c1915"/>
+  <path d="M120 720 C280 640 360 690 540 620 C720 550 820 640 1040 560" fill="none" stroke="#efe6d6" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="280" cy="668" r="12" fill="#c24d24"/>
+  <circle cx="540" cy="620" r="12" fill="#efe6d6"/>
+  <circle cx="820" cy="612" r="12" fill="#c24d24"/>
+</svg>

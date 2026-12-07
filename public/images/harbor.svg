@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sample harbor illustration">
+  <rect width="1200" height="800" fill="#d7e3df"/>
+  <rect x="0" y="430" width="1200" height="70" fill="#1b4a3e"/>
+  <rect x="0" y="520" width="1200" height="40" fill="#1b4a3e" opacity="0.55"/>
+  <rect x="0" y="590" width="1200" height="26" fill="#1b4a3e" opacity="0.35"/>
+  <rect x="0" y="660" width="1200" height="140" fill="#c24d24"/>
+  <rect x="90" y="180" width="460" height="280" fill="#1c1915"/>
+  <rect x="130" y="230" width="90" height="70" fill="#efe6d6"/>
+  <rect x="250" y="230" width="90" height="70" fill="#efe6d6"/>
+  <rect x="370" y="230" width="90" height="70" fill="#c24d24"/>
+  <rect x="130" y="330" width="330" height="18" fill="#efe6d6" opacity="0.7"/>
+  <rect x="640" y="250" width="28" height="210" fill="#1c1915"/>
+  <rect x="640" y="250" width="220" height="18" fill="#1c1915"/>
+  <rect x="760" y="300" width="280" height="160" fill="#efe6d6"/>
+  <circle cx="900" cy="160" r="56" fill="#c24d24"/>
+</svg>

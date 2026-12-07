@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sample camera illustration">
+  <rect width="1200" height="800" fill="#1c1915"/>
+  <rect x="160" y="220" width="760" height="420" rx="24" fill="#efe6d6"/>
+  <rect x="230" y="160" width="220" height="80" fill="#c24d24"/>
+  <circle cx="500" cy="430" r="130" fill="#1b4a3e"/>
+  <circle cx="500" cy="430" r="78" fill="#1c1915"/>
+  <circle cx="500" cy="430" r="28" fill="#efe6d6"/>
+  <circle cx="820" cy="330" r="22" fill="#c24d24"/>
+  <g fill="#efe6d6">
+    <rect x="180" y="250" width="28" height="36"/>
+    <rect x="180" y="310" width="28" height="36"/>
+    <rect x="180" y="370" width="28" height="36"/>
+    <rect x="180" y="430" width="28" height="36"/>
+    <rect x="180" y="490" width="28" height="36"/>
+    <rect x="180" y="550" width="28" height="36"/>
+    <rect x="872" y="250" width="28" height="36"/>
+    <rect x="872" y="310" width="28" height="36"/>
+    <rect x="872" y="370" width="28" height="36"/>
+    <rect x="872" y="430" width="28" height="36"/>
+    <rect x="872" y="490" width="28" height="36"/>
+    <rect x="872" y="550" width="28" height="36"/>
+  </g>
+</svg>
