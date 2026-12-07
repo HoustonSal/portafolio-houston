@@ -42,15 +42,22 @@ export default async function HobbyDetailPage({ params }: PageProps) {
       <h1 className="case-title">{hobby.title}</h1>
       <p className="lede cluster">{hobby.summary}</p>
       <div className="section-block">
-        <SampleFigure src={hobby.image} alt={hobby.imageAlt} caption="Sample illustration" ratio="16 / 9" />
+        <SampleFigure
+          src={hobby.image}
+          alt={hobby.imageAlt}
+          ratio={hobby.imageRatio ?? "16 / 9"}
+          narrow={hobby.imageRatio === "3 / 4"}
+        />
       </div>
-      <div className="section-block prose">
-        {hobby.story.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
-        ))}
-      </div>
+      {hobby.details.length > 0 ? (
+        <ul className="detail-list section-block">
+          {hobby.details.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+      ) : null}
       <section className="section-block">
-        <h2>Other sample hobbies</h2>
+        <h2>Other hobbies</h2>
         <ul className="pills cluster">
           {others.map((item) => (
             <li key={item.slug}>

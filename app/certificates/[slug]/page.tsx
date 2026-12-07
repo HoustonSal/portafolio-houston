@@ -54,18 +54,23 @@ export default async function CertificateDetailPage({ params }: PageProps) {
           <dt>Category</dt>
           <dd>{item.category}</dd>
         </div>
-        <div>
-          <dt>Credential id</dt>
-          <dd>{item.credentialId}</dd>
-        </div>
+        {item.credentialId ? (
+          <div>
+            <dt>Credential id</dt>
+            <dd>{item.credentialId}</dd>
+          </div>
+        ) : null}
       </dl>
       <div className="case-layout section-block">
         <div className="prose">
           <p>{item.summary}</p>
-          <p>
-            This id is fictional. When you add a real credential, you can keep the id here and link
-            out to the issuer if you want a public verification page.
-          </p>
+          {item.url ? (
+            <p>
+              <a className="text-link" href={item.url} target="_blank" rel="noreferrer">
+                Open the certificate
+              </a>
+            </p>
+          ) : null}
         </div>
         <aside className="side-block">
           <Image
@@ -76,7 +81,7 @@ export default async function CertificateDetailPage({ params }: PageProps) {
             unoptimized
             className="seal"
           />
-          <h2 className="cluster">Skills named on the sample</h2>
+          <h2 className="cluster">Topics</h2>
           <ul className="pills cluster">
             {item.skills.map((skill) => (
               <li key={skill}>{skill}</li>

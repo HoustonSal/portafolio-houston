@@ -5,14 +5,19 @@ export function SampleFigure({
   alt,
   caption,
   ratio = "3 / 2",
+  narrow = false,
 }: {
   src: string;
   alt: string;
   caption?: string;
   ratio?: string;
+  narrow?: boolean;
 }) {
   return (
-    <figure className="figure" style={{ "--ratio": ratio } as React.CSSProperties}>
+    <figure
+      className={narrow ? "figure narrow" : "figure"}
+      style={{ "--ratio": ratio } as React.CSSProperties}
+    >
       <div className="figure-frame">
         <Image
           src={src}

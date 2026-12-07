@@ -26,7 +26,6 @@ export function SiteNav({ onNavigate }: { onNavigate?: () => void }) {
                 aria-current={current ? "page" : undefined}
                 onClick={onNavigate}
               >
-                <span className="nav-index">{item.index}</span>
                 <span>{item.label}</span>
               </Link>
             </li>

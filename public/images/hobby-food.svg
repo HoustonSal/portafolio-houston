@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Food and coffee illustration">
+  <rect width="1200" height="800" fill="#f3e6d2"/>
+  <ellipse cx="430" cy="470" rx="210" ry="48" fill="#1c1915"/>
+  <ellipse cx="430" cy="430" rx="190" ry="70" fill="#efe6d6"/>
+  <ellipse cx="430" cy="410" rx="150" ry="48" fill="#c24d24"/>
+  <path d="M760 280 h150 a90 90 0 0 1 0 180 H760" fill="none" stroke="#1c1915" stroke-width="28"/>
+  <path d="M790 250 V210" stroke="#1b4a3e" stroke-width="16" stroke-linecap="round"/>
+  <path d="M860 240 V190" stroke="#1b4a3e" stroke-width="16" stroke-linecap="round"/>
+  <path d="M930 250 V210" stroke="#1b4a3e" stroke-width="16" stroke-linecap="round"/>
+  <rect x="720" y="300" width="220" height="230" rx="24" fill="#1c1915"/>
+  <rect x="745" y="325" width="170" height="150" rx="12" fill="#efe6d6"/>
+</svg>

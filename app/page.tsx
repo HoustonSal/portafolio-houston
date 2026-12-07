@@ -38,9 +38,9 @@ export default function HomePage() {
           </div>
         </div>
         <SampleFigure
-          src={profile.portrait}
-          alt={profile.portraitAlt}
-          caption="Sample portrait. Replace public/images/portrait.svg."
+          src={profile.homePhoto}
+          alt={profile.homePhotoAlt}
+          caption="Night hike"
           ratio="4 / 5"
         />
       </section>
@@ -48,15 +48,15 @@ export default function HomePage() {
       <ul className="stats">
         <li>
           <strong>{experience.length}</strong>
-          <span>sample roles</span>
+          <span>roles</span>
         </li>
         <li>
           <strong>{certificates.length}</strong>
-          <span>sample certificates</span>
+          <span>certificates</span>
         </li>
         <li>
           <strong>
-            {education.start}–{education.end}
+            {education.range}
           </strong>
           <span>{education.degree}</span>
         </li>
@@ -72,12 +72,11 @@ export default function HomePage() {
 
       <section className="section-block">
         <h2>Sections</h2>
-        <p className="lede">Each part of the portfolio has its own page. The copy and pictures are placeholders.</p>
+        <p className="lede">Each part of the portfolio has its own page.</p>
         <ul className="contents-list">
           {navigation.slice(1).map((item) => (
             <li key={item.href}>
               <Link className="contents-link" href={item.href}>
-                <span className="nav-index">{item.index}</span>
                 <span className="contents-label">{item.label}</span>
                 <span className="contents-desc">{item.description}</span>
                 <span aria-hidden="true">→</span>

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Certificate } from "@/content/portfolio";
 
-const filters = ["All", "Cloud", "Interface", "Delivery", "Data"] as const;
+const filters = ["All", "Interface", "Backend", "Cloud", "Data", "Security", "Delivery"] as const;
 type Filter = (typeof filters)[number];
 
 export function CertificateBrowser({ items }: { items: Certificate[] }) {
@@ -55,7 +55,7 @@ export function CertificateBrowser({ items }: { items: Certificate[] }) {
         Showing {visible.length} of {items.length}
       </p>
       {visible.length === 0 ? (
-        <p className="empty">No sample certificates match that filter.</p>
+        <p className="empty">No certificates match that filter.</p>
       ) : (
         <div className="cert-grid">
           {visible.map((item) => (

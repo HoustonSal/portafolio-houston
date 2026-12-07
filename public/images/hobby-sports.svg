@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Sports illustration">
+  <rect width="1200" height="800" fill="#f3e6d2"/>
+  <path d="M0 470 C240 390 420 520 680 440 C900 380 1040 450 1200 400 V800 H0 Z" fill="#1b4a3e"/>
+  <path d="M0 620 C280 560 480 680 780 600 C980 540 1100 590 1200 560 V800 H0 Z" fill="#1c1915"/>
+  <circle cx="620" cy="300" r="110" fill="#efe6d6" stroke="#1c1915" stroke-width="14"/>
+  <path d="M560 230 C600 300 600 360 560 430" fill="none" stroke="#1c1915" stroke-width="10"/>
+  <path d="M680 230 C640 300 640 360 680 430" fill="none" stroke="#1c1915" stroke-width="10"/>
+  <path d="M520 300 H720" stroke="#c24d24" stroke-width="10"/>
+</svg>

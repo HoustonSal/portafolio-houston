@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import type { Experience } from "@/content/portfolio";
 import { SampleFigure } from "@/components/SampleFigure";
 
-const filters = ["All", "Full stack", "Frontend", "Backend"] as const;
+const filters = ["All", "Frontend", "Full stack", "Leadership", "Backend"] as const;
 type Filter = (typeof filters)[number];
 
 export function ExperienceBrowser({ roles }: { roles: Experience[] }) {
@@ -36,7 +36,7 @@ export function ExperienceBrowser({ roles }: { roles: Experience[] }) {
         </p>
       </div>
       {visible.length === 0 ? (
-        <p className="empty">No sample roles match this focus.</p>
+        <p className="empty">No roles match this focus.</p>
       ) : (
         <ol className="timeline">
           {visible.map((role) => (

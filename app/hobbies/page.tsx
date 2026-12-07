@@ -5,21 +5,20 @@ import { hobbies } from "@/content/portfolio";
 
 export const metadata: Metadata = {
   title: "Hobbies",
-  description: "Sample hobbies with a page for each one.",
+  description: "Travel, the outdoors, games, food, and sports.",
 };
 
 export default function HobbiesPage() {
   return (
     <>
       <PageHeader
-        index="05"
         kicker="Hobbies"
         title={
           <>
             Away from the <em>keyboard.</em>
           </>
         }
-        lede="Sample hobbies. Choose one here, then open its page. Swap the titles, the cadence, and the illustrations when you have your own."
+        lede="Travel, the outdoors, games, food, and the teams I follow. Choose one, then open its page."
       />
       <HobbySpotlight hobbies={hobbies} />
     </>

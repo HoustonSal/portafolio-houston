@@ -1,6 +1,7 @@
 /**
- * Sample portfolio content.
- * Replace the copy and point `image` fields at your own files in /public/images.
+ * Portfolio content.
+ * Personal information, experience, the degree, and certificates come from
+ * Houston's resume and certificate files. Hobbies are the interests he listed.
  */
 
 export type NavItem = {
@@ -27,7 +28,7 @@ export type Experience = {
   location: string;
   start: string;
   end: string;
-  focus: "Full stack" | "Frontend" | "Backend";
+  focus: "Full stack" | "Frontend" | "Backend" | "Leadership";
   summary: string;
   story: string[];
   highlights: string[];
@@ -41,8 +42,9 @@ export type Certificate = {
   title: string;
   issuer: string;
   year: string;
-  category: "Cloud" | "Interface" | "Delivery" | "Data";
-  credentialId: string;
+  category: "Cloud" | "Interface" | "Backend" | "Security" | "Delivery" | "Data";
+  credentialId?: string;
+  url?: string;
   summary: string;
   skills: string[];
   image: string;
@@ -54,29 +56,34 @@ export type Hobby = {
   title: string;
   cadence: string;
   summary: string;
-  story: string[];
+  details: string[];
   image: string;
   imageAlt: string;
+  imageRatio?: string;
 };
 
 export const profile = {
-  name: "Houston",
-  role: "Full-Stack Developer",
-  location: "Mazatlán, Sinaloa",
-  timezone: "America/Mazatlan",
-  email: "houston@example.com",
-  phone: "+52 669 000 0000",
-  availability: "Open to full-time roles and selected freelance work",
-  headline: "I ship the interface, the API, and the data underneath.",
+  name: "Houston Salgado",
+  role: "Senior Front End Developer",
+  location: "Guadalajara, Jalisco, México",
+  timezone: "America/Mexico_City",
+  email: "houstonsistemas@gmail.com",
+  phone: "(+52) 332 292 5218",
+  availability: "Remote",
+  headline: "I build scalable web applications and enterprise e-commerce platforms.",
   lede:
-    "Sample introduction for a full-stack developer who likes small teams, calm interfaces, and services that stay understandable after the launch week. Swap this paragraph when your own story is ready.",
-  portrait: "/images/portrait.svg",
-  portraitAlt: "Sample illustrated portrait of a developer beside a sunlit window",
-  now: "Sample status: untangling a billing service and sketching a quieter admin UI.",
-  languages: ["English", "Spanish"],
+    "Senior frontend engineer with 9+ years delivering web applications, now expanding into full-stack work with Angular, React, TypeScript, Node.js, and Next.js.",
+  portrait: "/images/portrait.jpg",
+  portraitAlt:
+    "Houston Salgado standing in the snow, holding a snowboard, with goggles on and a snow-covered mountain behind him",
+  homePhoto: "/images/home.jpg",
+  homePhotoAlt:
+    "Houston Salgado standing in the snow at night, holding a trekking pole, with trees and a bright moon behind him",
+  now: "Studying full-stack development with Next.js 15 and Redux Toolkit, plus cybersecurity and AI risk fundamentals for IT work.",
+  languages: ["Spanish (C2)", "English (C1)"],
   links: [
-    { label: "GitHub", href: "https://github.com/example" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/example" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/houston-salgado/" },
+    { label: "GitHub", href: "https://github.com/HoustonSal" },
   ],
 };
 
@@ -109,7 +116,7 @@ export const navigation: NavItem[] = [
     index: "04",
     href: "/education",
     label: "Bachelor's degree",
-    description: "University years, coursework, and thesis",
+    description: "Computer Engineering at ITESO",
   },
   {
     index: "05",
@@ -124,267 +131,395 @@ export const facts: Fact[] = [
   { label: "Email", value: profile.email },
   { label: "Phone", value: profile.phone },
   { label: "Languages", value: profile.languages.join(" · ") },
-  { label: "Focus", value: "Product engineering across the stack" },
+  { label: "Focus", value: "Frontend, expanding into full stack" },
   { label: "Availability", value: profile.availability },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Interface",
-    items: ["TypeScript", "React", "Next.js", "CSS", "Accessibility"],
+    title: "Frontend",
+    items: [
+      "Angular",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Redux / Redux Toolkit",
+      "NgRx & RxJS",
+      "Tailwind CSS",
+    ],
   },
   {
-    title: "Services",
-    items: ["Node.js", "REST", "GraphQL", "Auth", "Background jobs"],
+    title: "Backend",
+    items: ["Node.js", "Express", "Java Sprint Boot"],
   },
   {
-    title: "Data",
-    items: ["PostgreSQL", "Redis", "Prisma", "SQL modeling"],
-  },
-  {
-    title: "Practice",
-    items: ["Testing", "CI", "Code review", "Observability"],
+    title: "Tooling",
+    items: ["Git", "Docker", "AWS (EC2, S3)", "Jest", "JUnit"],
   },
 ];
 
 export const about = [
-  "This is placeholder biography copy. It sketches a developer who started in backend services, moved closer to the interface, and now prefers owning a feature from the schema to the last empty state.",
-  "The second paragraph is also sample text. Use it for the kind of work you want next: product teams, platforms, or the specific industries you care about. Keep the voice in the first person so the rest of the site stays consistent.",
-  "A third short paragraph can hold something a résumé usually misses. A city, a way of working, or the kind of teammate you are in a review. Replace all three blocks together.",
+  "I am a senior frontend engineer with more than nine years delivering scalable web applications and enterprise e-commerce platforms. I am expanding that work into full-stack development.",
+  "My day-to-day stack is Angular, React, TypeScript, and JavaScript, with hands-on Node.js, Express, Next.js, Redux, Tailwind CSS, Docker, and AWS fundamentals.",
+  "I have led development initiatives that cut load times and error rates, and I build reusable architectures that help a team move from build through release.",
 ];
 
 export const experience: Experience[] = [
   {
-    slug: "northwind-labs",
-    role: "Senior Full-Stack Developer",
-    company: "Northwind Labs",
-    location: "Remote · Mazatlán",
-    start: "2023",
+    slug: "tata-consultancy-services",
+    role: "Senior Front End Developer",
+    company: "Tata Consultancy Services",
+    location: "Guadalajara, Jalisco, Mexico (Remote)",
+    start: "Jul 2022",
     end: "Present",
-    focus: "Full stack",
-    summary:
-      "Sample role leading billing and account features for a multi-tenant product used by small finance teams.",
-    story: [
-      "Northwind is a fictional company in this portfolio. The work described here is a stand-in for a senior full-stack role: a billing domain, an admin UI, and the operational glue between them.",
-      "The sample outcome is a calmer upgrade path for customers and fewer late-night pages when invoices fail. Replace the story with the real product, your scope, and the result you can stand behind.",
-    ],
-    highlights: [
-      "Designed a subscription model that finance and engineering could both read.",
-      "Rebuilt the invoice screen so failed payments explained the next step.",
-      "Added tracing around the payment webhook so on-call could see the failing hop.",
-    ],
-    stack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Redis"],
-    image: "/images/northwind.svg",
-    imageAlt: "Sample geometric illustration of overlapping product panels",
-  },
-  {
-    slug: "harbor-and-co",
-    role: "Full-Stack Developer",
-    company: "Harbor & Co.",
-    location: "Guadalajara, Mexico",
-    start: "2021",
-    end: "2023",
-    focus: "Full stack",
-    summary:
-      "Sample commerce role across a storefront, an inventory API, and the nightly jobs that kept both honest.",
-    story: [
-      "Harbor & Co. is placeholder retail. Picture a catalog that had outgrown a spreadsheet and a checkout that needed a clearer contract with the warehouse.",
-      "Use this page to show a feature you owned end to end. The dummy highlights talk about stock accuracy and a faster product page. Swap in your numbers if you have them.",
-    ],
-    highlights: [
-      "Cut a class of oversell bugs by giving inventory one source of truth.",
-      "Shipped a product page that stayed responsive on a slow market connection.",
-      "Documented the order state machine so support stopped guessing.",
-    ],
-    stack: ["React", "Node.js", "PostgreSQL", "REST"],
-    image: "/images/harbor.svg",
-    imageAlt: "Sample illustration of a warehouse block beside banded water",
-  },
-  {
-    slug: "lumenstack",
-    role: "Frontend Engineer",
-    company: "Lumenstack",
-    location: "Mexico City, Mexico",
-    start: "2019",
-    end: "2021",
     focus: "Frontend",
     summary:
-      "Sample interface role on a design system and the customer dashboard that consumed it.",
+      "Built and tuned the Publications experience on the core application, including a contingency feature used in a 2025 production incident.",
     story: [
-      "Lumenstack stands in for a product company with a growing component kit. The sample work is about making screens consistent without freezing the design.",
-      "Replace this with the real surface you worked on. Mention the constraints: legacy CSS, a tight release, or a team that was still forming its taste.",
+      "At Tata Consultancy Services I work as a senior front end developer, remote from Guadalajara. The role is centered on the Publications area of a core application.",
+      "The work mixes new pages, shared Angular and React components, and REST integrations, with a steady focus on load time and production errors.",
     ],
     highlights: [
-      "Published a component set with written usage notes, not only a gallery.",
-      "Rebuilt dashboard filters so keyboard users could complete the same task.",
-      "Paired with design on empty, loading, and error states before the happy path.",
+      "Built the Publications page from the ground up on top of the core application, cutting data load time from 6s to 3s.",
+      "Reduced reported errors by 25% and shaved an additional 2s off site load time through component reuse, dead-code removal, and lazy loading.",
+      "Developed a contingency feature with the Publications team that was activated during a critical 2025 incident and performed reliably in production.",
+      "Developed reusable Angular and React components and shared libraries, improving team productivity and reducing development time.",
+      "Integrated complex RESTful APIs, keeping data flow seamless and application performance in check.",
     ],
-    stack: ["React", "TypeScript", "CSS", "Storybook"],
-    image: "/images/lumen.svg",
-    imageAlt: "Sample illustration of signal arcs over a dark field",
+    stack: ["Angular", "React", "REST"],
+    image: "/images/northwind.svg",
+    imageAlt: "Geometric illustration of overlapping product panels",
   },
   {
-    slug: "civic-byte",
-    role: "Junior Backend Developer",
-    company: "Civic Byte",
-    location: "Culiacán, Mexico",
-    start: "2017",
-    end: "2019",
-    focus: "Backend",
+    slug: "ordering-technical-project-manager",
+    role: "Technical Project Manager",
+    company: "Ordering",
+    location: "Guadalajara, Jalisco, Mexico (Remote)",
+    start: "Jan 2020",
+    end: "Jul 2022",
+    focus: "Leadership",
     summary:
-      "Sample first role building internal tools for a municipal services pilot.",
+      "Led e-commerce launches for Burger King, P.F. Chang's, Starbucks, and Archie's across Colombia, Chile, and Argentina.",
     story: [
-      "Civic Byte is fictional. The point of this entry is a junior backend chapter: APIs, a queue, and the first time production data disagreed with the spec.",
-      "When you rewrite it, keep one concrete lesson. Early roles read better when they show judgment, not a list of every library on the machine.",
+      "At Ordering I moved from feature work into technical project management, still remote from Guadalajara.",
+      "The job was cross-functional delivery: customer-facing products, a call-center product, and mobile apps, carried from launch into the maintenance clients kept requesting.",
     ],
     highlights: [
-      "Shipped an intake API for requests that used to arrive as email attachments.",
-      "Added a retry policy for a flaky upstream lookup.",
-      "Wrote the first runbook the on-call rotation actually used.",
+      "Led production launch of e-commerce platforms for Burger King, P.F. Chang's, Starbucks, and Archie's across Colombia, Chile, and Argentina.",
+      "Contributed to a 10% sales increase by launching a new call-center product built with the Ordering team.",
+      "Directed development of customer-facing and internal delivery mobile apps across multiple markets.",
+      "Managed cross-functional delivery with GitHub, React, Angular, Asana, and Agile/Scrum from launch through ongoing maintenance.",
     ],
-    stack: ["Node.js", "PostgreSQL", "REST", "Docker"],
-    image: "/images/civic.svg",
-    imageAlt: "Sample illustration of a colonnade over a civic grid",
+    stack: ["React", "Angular", "GitHub", "Asana", "Agile/Scrum"],
+    image: "/images/harbor.svg",
+    imageAlt: "Illustration of a commercial building beside banded water",
+  },
+  {
+    slug: "ordering-front-end-developer",
+    role: "Front End Developer",
+    company: "Ordering",
+    location: "Guadalajara, Jalisco, Mexico",
+    start: "Apr 2017",
+    end: "Jan 2020",
+    focus: "Frontend",
+    summary:
+      "Delivered Angular features and UI updates for international clients, with reusable components kept in Git.",
+    story: [
+      "This was my first role at Ordering, on site in Guadalajara, before the project-management chapter.",
+      "The work was client-facing Angular: custom features, interface updates, and components other people could reuse.",
+    ],
+    highlights: [
+      "Delivered Angular-based custom features and UI updates for international clients.",
+      "Implemented reusable UI components and maintained code quality using Git.",
+    ],
+    stack: ["Angular", "Git"],
+    image: "/images/lumen.svg",
+    imageAlt: "Illustration of signal arcs over a dark field",
   },
 ];
 
 export const certificates: Certificate[] = [
   {
-    slug: "aws-developer-associate",
-    title: "AWS Certified Developer – Associate",
-    issuer: "Amazon Web Services",
-    year: "2024",
-    category: "Cloud",
-    credentialId: "AWS-SAMPLE-2048",
-    summary:
-      "Sample cloud credential. Replace the title, issuer, year, and id with the certificate you actually hold.",
-    skills: ["Lambda", "API Gateway", "IAM", "DynamoDB", "CloudWatch"],
-    image: "/images/seal-cloud.svg",
-    imageAlt: "Sample cloud seal in copper and forest green",
-  },
-  {
-    slug: "meta-frontend",
-    title: "Meta Front-End Developer Certificate",
-    issuer: "Meta",
-    year: "2023",
-    category: "Interface",
-    credentialId: "META-SAMPLE-1180",
-    summary:
-      "Sample interface program covering React, responsive layout, and a capstone that is still dummy text.",
-    skills: ["React", "HTML", "CSS", "UI state", "Version control"],
-    image: "/images/seal-interface.svg",
-    imageAlt: "Sample interface seal made of stacked frames",
-  },
-  {
-    slug: "psm-i",
-    title: "Professional Scrum Master I",
-    issuer: "Scrum.org",
-    year: "2022",
+    slug: "become-a-product-manager",
+    title: "Become a Product Manager | Learn the Skills & Get the Job",
+    issuer: "Udemy",
+    year: "Oct 9, 2026",
     category: "Delivery",
-    credentialId: "PSM-SAMPLE-7741",
+    credentialId: "UC-67f7c101-9cb7-4bcb-ae0c-af6d07b92014",
+    url: "https://ude.my/UC-67f7c101-9cb7-4bcb-ae0c-af6d07b92014",
     summary:
-      "Sample delivery credential. Use this slot for a process, leadership, or collaboration certificate.",
-    skills: ["Sprint planning", "Facilitation", "Backlog clarity"],
+      "Certificate of completion, 13 hours. Instructors: Cole Mercer and Evan Kimbrell.",
+    skills: ["Product management"],
     image: "/images/seal-delivery.svg",
-    imageAlt: "Sample delivery seal with a ring of short marks",
+    imageAlt: "Delivery seal for the product management certificate",
   },
   {
-    slug: "google-data-analytics",
-    title: "Google Data Analytics Certificate",
-    issuer: "Google",
-    year: "2021",
-    category: "Data",
-    credentialId: "GOOGLE-SAMPLE-3360",
+    slug: "graphql-with-react",
+    title: "GraphQL with React: The Complete Developers Guide",
+    issuer: "Udemy",
+    year: "Sep 30, 2026",
+    category: "Interface",
+    credentialId: "UC-654baf85-b1c6-47a6-a3dc-aca01f456411",
+    url: "https://ude.my/UC-654baf85-b1c6-47a6-a3dc-aca01f456411",
+    summary: "Certificate of completion, 13 hours. Instructor: Stephen Grider.",
+    skills: ["GraphQL", "React"],
+    image: "/images/seal-interface.svg",
+    imageAlt: "Interface seal for the GraphQL with React certificate",
+  },
+  {
+    slug: "fullstack-java-spring-react",
+    title: "Full-Stack Java Developer Course with Spring Boot 4 & React",
+    issuer: "Udemy",
+    year: "Sep 24, 2026",
+    category: "Backend",
+    credentialId: "UC-4b2ccea9-5bc1-4cdf-8a0d-87018af3a094",
+    url: "https://ude.my/UC-4b2ccea9-5bc1-4cdf-8a0d-87018af3a094",
     summary:
-      "Sample data program. Point this at a real course if you want the certificates page to show analysis work.",
-    skills: ["Spreadsheets", "SQL", "Visualization", "Cleaning data"],
+      "Certificate of completion, 20 hours. Instructor: Ramesh Fadatare (Java Guides).",
+    skills: ["Java", "Spring Boot", "React"],
     image: "/images/seal-data.svg",
-    imageAlt: "Sample data seal with a small bar chart",
+    imageAlt: "Seal for the full-stack Java certificate",
+  },
+  {
+    slug: "csharp-basics",
+    title: "C# Basics for Beginners: Learn C# Fundamentals by Coding",
+    issuer: "Udemy",
+    year: "Sep 18, 2026",
+    category: "Backend",
+    credentialId: "UC-199c586e-3ff0-408c-9170-f795b3b32720",
+    url: "https://ude.my/UC-199c586e-3ff0-408c-9170-f795b3b32720",
+    summary: "Certificate of completion, 5.5 hours. Instructor: Mosh Hamedani.",
+    skills: ["C#"],
+    image: "/images/seal-data.svg",
+    imageAlt: "Seal for the C# fundamentals certificate",
+  },
+  {
+    slug: "apache-kafka-beginners",
+    title: "Apache Kafka Series - Learn Apache Kafka for Beginners v3",
+    issuer: "Udemy",
+    year: "Sep 14, 2026",
+    category: "Data",
+    credentialId: "UC-dffbf677-34a6-4b98-baa9-a92cc6323fc1",
+    url: "https://ude.my/UC-dffbf677-34a6-4b98-baa9-a92cc6323fc1",
+    summary:
+      "Certificate of completion, 8.5 hours. Instructors: Stephane Maarek and Conduktor Kafkademy.",
+    skills: ["Apache Kafka"],
+    image: "/images/seal-data.svg",
+    imageAlt: "Data seal for the Apache Kafka certificate",
+  },
+  {
+    slug: "aws-cloud-practitioner-clf-c02",
+    title: "Ultimate AWS Certified Cloud Practitioner CLF-C02 2026",
+    issuer: "Udemy",
+    year: "Sep 9, 2026",
+    category: "Cloud",
+    credentialId: "UC-662c6c76-5c18-47a3-8527-7277a591b5dd",
+    url: "https://ude.my/UC-662c6c76-5c18-47a3-8527-7277a591b5dd",
+    summary: "Certificate of completion, 14.5 hours. Instructor: Stephane Maarek.",
+    skills: ["AWS", "Cloud Practitioner", "CLF-C02"],
+    image: "/images/seal-cloud.svg",
+    imageAlt: "Cloud seal for the AWS Cloud Practitioner certificate",
+  },
+  {
+    slug: "node-js-advanced-concepts",
+    title: "Node JS: Advanced Concepts",
+    issuer: "Udemy",
+    year: "Sep 2, 2026",
+    category: "Backend",
+    credentialId: "UC-4ea9bfff-8562-4e22-887c-f05101f36056",
+    url: "https://ude.my/UC-4ea9bfff-8562-4e22-887c-f05101f36056",
+    summary: "Certificate of completion, 16 hours. Instructor: Stephen Grider.",
+    skills: ["Node.js"],
+    image: "/images/seal-data.svg",
+    imageAlt: "Seal for the Node.js advanced concepts certificate",
+  },
+  {
+    slug: "react-hooks",
+    title: "React Hooks Tutorial - Master React Hooks Development",
+    issuer: "Udemy",
+    year: "Aug 24, 2026",
+    category: "Interface",
+    credentialId: "UC-0204d92e-fd9b-4b86-afd4-fac818b92b15",
+    url: "https://ude.my/UC-0204d92e-fd9b-4b86-afd4-fac818b92b15",
+    summary: "Certificate of completion, 18.5 hours. Instructor: David Joseph Katz.",
+    skills: ["React", "Hooks"],
+    image: "/images/seal-interface.svg",
+    imageAlt: "Interface seal for the React Hooks certificate",
+  },
+  {
+    slug: "node-with-react-fullstack",
+    title: "Node with React: Fullstack Web Development",
+    issuer: "Udemy",
+    year: "Aug 7, 2026",
+    category: "Interface",
+    credentialId: "UC-5bb43a16-fb08-460e-9428-452b43aee5bf",
+    url: "https://ude.my/UC-5bb43a16-fb08-460e-9428-452b43aee5bf",
+    summary: "Certificate of completion, 25.5 hours. Instructor: Stephen Grider.",
+    skills: ["Node.js", "React"],
+    image: "/certificates/node-react-fullstack.jpg",
+    imageAlt: "Udemy certificate for Node with React fullstack web development",
+  },
+  {
+    slug: "java-oop-2026",
+    title: "Java OOP: Object Oriented Programming with Exercises - 2026",
+    issuer: "Udemy",
+    year: "May 27, 2026",
+    category: "Backend",
+    credentialId: "UC-602602aa-2d44-4ef6-8d4c-e4c4ac0bf253",
+    url: "https://ude.my/UC-602602aa-2d44-4ef6-8d4c-e4c4ac0bf253",
+    summary:
+      "Certificate of completion, 3.5 hours. Instructors: Andrii Partola, ITER Academy. Reference number 0004.",
+    skills: ["Java", "Object-oriented programming"],
+    image: "/certificates/java-oop.jpg",
+    imageAlt: "Udemy certificate for Java object-oriented programming",
+  },
+  {
+    slug: "application-security-fundamentals",
+    title: "Application Security Fundamentals for the Absolute Beginners",
+    issuer: "Udemy",
+    year: "May 25, 2026",
+    category: "Security",
+    credentialId: "UC-40d7491a-56fb-4ece-abbc-06d9c823a175",
+    url: "https://ude.my/UC-40d7491a-56fb-4ece-abbc-06d9c823a175",
+    summary:
+      "Certificate of completion, 6 hours. Instructors: A Security Guru and Raghu The Security Expert.",
+    skills: ["Application security"],
+    image: "/certificates/application-security.jpg",
+    imageAlt: "Udemy certificate for application security fundamentals",
+  },
+  {
+    slug: "cybersecurity-ai-risk",
+    title: "Cybersecurity & AI Risk Management for IT Professionals",
+    issuer: "Udemy",
+    year: "May 25, 2026",
+    category: "Security",
+    credentialId: "UC-6dd150ec-88e5-461f-bdd2-774d7f1548e5",
+    url: "https://ude.my/UC-6dd150ec-88e5-461f-bdd2-774d7f1548e5",
+    summary:
+      "Certificate of completion, 7.5 hours. Instructor: Alexander Oni. The course handbook covers risk identification, assessment, and treatment, including mitigation, avoidance, transference, and acceptance, plus vulnerability management and third-party cyber risk.",
+    skills: ["Cybersecurity", "AI risk", "Risk management"],
+    image: "/certificates/cyber-ai-risk.jpg",
+    imageAlt: "Udemy certificate for cybersecurity and AI risk management",
+  },
+  {
+    slug: "tcs-cyber-security-assessment",
+    title: "CLP - Cyber Security - Generic - Assessment Only - E0 Mar 2026",
+    issuer: "Tata Consultancy Services",
+    year: "May 25, 2026",
+    category: "Security",
+    credentialId: "2458986",
+    summary:
+      "Self-paced assessment completed by Houston Salgado Duran. Final assessment score 24 of 25 (96%), grade A, status Pass. The report lists a course duration of 1,095 days.",
+    skills: ["Cyber security", "Assessment"],
+    image: "/images/seal-cloud.svg",
+    imageAlt: "Seal for the TCS cyber security assessment",
+  },
+  {
+    slug: "ultimate-redux-toolkit-2026",
+    title: "The Ultimate Redux Course 2026 - [LATEST Redux-toolkit]",
+    issuer: "Udemy",
+    year: "May 19, 2026",
+    category: "Interface",
+    credentialId: "UC-62de0597-1d06-4ae5-9190-38eb7251ffd8",
+    url: "https://ude.my/UC-62de0597-1d06-4ae5-9190-38eb7251ffd8",
+    summary: "Certificate of completion, 4 hours. Instructor: Code Bless You.",
+    skills: ["Redux", "Redux Toolkit"],
+    image: "/certificates/redux-toolkit.jpg",
+    imageAlt: "Udemy certificate for the Ultimate Redux course",
+  },
+  {
+    slug: "build-with-gemini",
+    title: "Build with Gemini",
+    issuer: "Google Cloud",
+    year: "Skill badge",
+    category: "Cloud",
+    summary:
+      "Google Cloud skill badge in artificial intelligence, intermediate level. The badge image does not show an issue date or credential number.",
+    skills: ["Gemini", "Artificial intelligence"],
+    image: "/certificates/build-with-gemini.png",
+    imageAlt: "Google Cloud Build with Gemini skill badge, intermediate",
   },
 ];
 
 export const education = {
   degree: "Bachelor of Science",
-  field: "Computer Science",
-  school: "Costa Verde University",
-  campus: "Culiacán, Sinaloa",
-  start: "2013",
-  end: "2017",
-  gpa: "3.7 / 4.0",
-  thesis:
-    "A quieter queue: scheduling background jobs for small service teams.",
-  thesisNote:
-    "Sample thesis title. Replace it with your real project, or remove the block if you would rather highlight coursework.",
+  field: "Computer Engineering",
+  school: "Instituto Tecnológico de Estudios Superiores de Occidente",
+  campus: "Guadalajara, Jalisco, México",
+  start: "Aug 2013",
+  end: "Dec 2017",
+  range: "2013–2017",
   summary:
-    "Placeholder university entry. Costa Verde University is fictional, standing in for a bachelor's degree in computer science. Change the school, the years, and the courses to match your record.",
+    "Bachelor of Science in Computer Engineering from Instituto Tecnológico de Estudios Superiores de Occidente (ITESO) in Guadalajara.",
   story: [
-    "The degree page is a single story rather than a list of schools. It is the right shape for one bachelor's program: where it was, what you studied, and the project that closed it.",
-    "Use the paragraphs for context a transcript cannot carry. A lab you liked, a professor who pushed you toward systems, or the summer you first shipped software for someone else.",
+    "I completed a Bachelor of Science in Computer Engineering at ITESO, in Guadalajara, from August 2013 through December 2017.",
   ],
-  coursework: [
-    "Algorithms and data structures",
-    "Databases",
-    "Operating systems",
-    "Computer networks",
-    "Human-computer interaction",
-    "Software engineering",
-  ],
-  image: "/images/campus.svg",
-  imageAlt: "Sample illustration of a low campus building, lawn, and tree",
+  image: "/images/campus.jpg",
+  imageAlt: "Illustration of a low campus building, lawn, and tree",
 };
 
 export const hobbies: Hobby[] = [
   {
-    slug: "malecon-runs",
-    title: "Malecón runs",
-    cadence: "Three mornings a week",
+    slug: "travel-and-culture",
+    title: "Travel & Culture",
+    cadence: "Countries, cities, cuisines",
     summary:
-      "Sample hobby. Easy kilometers along the water before the city gets loud.",
-    story: [
-      "This is placeholder text about running the malecón. Keep a hobby page short: what you do, how often, and why it still belongs in a work portfolio.",
-      "A second paragraph can name a small ritual. Here, it is the same stretch of sea wall and a playlist that does not change very often.",
+      "I love traveling and discovering different countries, cities, cultures, traditions, and cuisines.",
+    details: [
+      "I've been fortunate to visit the United States, Chile, Peru, and Argentina.",
+      "I've explored more than 13 states in Mexico.",
     ],
-    image: "/images/hobby-trail.svg",
-    imageAlt: "Sample illustration of hills, a path, and a low sun",
+    image: "/images/hobby-travel.jpg",
+    imageAlt: "Illustration of a sun over hills and a winding path",
   },
   {
-    slug: "film-photography",
-    title: "Film photography",
-    cadence: "A roll every few weeks",
-    summary:
-      "Sample hobby. Slow cameras, late scans, and frames you cannot check on the spot.",
-    story: [
-      "Swap this for the camera you actually carry. The dummy version is about waiting for the lab and liking the constraint.",
-      "If you want the page to feel personal, name a neighborhood you photograph and leave the gear list short.",
-    ],
-    image: "/images/hobby-film.svg",
-    imageAlt: "Sample illustration of a camera body and a strip of film",
+    slug: "outdoors",
+    title: "Outdoors",
+    cadence: "Beach and hiking",
+    summary: "Beach lover and hiking enthusiast.",
+    details: [],
+    image: "/images/hobby-outdoors.jpg",
+    imageAlt: "Illustration of a shoreline, a wave, and a trail over a hill",
   },
   {
-    slug: "weeknight-cooking",
-    title: "Weeknight cooking",
-    cadence: "Most evenings",
-    summary:
-      "Sample hobby. One pan, a short list of ingredients, dinner that does not become a project.",
-    story: [
-      "Placeholder cooking note. Use it for a cuisine, a weekend market, or the dish you make when you do not want to think.",
-      "The second paragraph is optional color. A favorite salsa, a stubborn rice method, or the person you cook for.",
+    slug: "gaming-and-entertainment",
+    title: "Gaming & Entertainment",
+    cadence: "PC, film, anime, Pokémon",
+    summary: "PC gamer, and a fan of movies, series, Marvel, anime, and Pokémon.",
+    details: [
+      "PC gamer.",
+      "Movie and TV series fan.",
+      "Marvel fan (Team Iron Man).",
+      "Anime fan.",
+      "Pokémon trainer.",
     ],
-    image: "/images/hobby-kitchen.svg",
-    imageAlt: "Sample illustration of a pan, a board, and rising steam",
+    image: "/images/hobby-gaming.jpg",
+    imageAlt: "A backlit keyboard, headphones, and game controllers on a desk",
   },
   {
-    slug: "guitar",
-    title: "Guitar",
-    cadence: "Evenings, quietly",
-    summary:
-      "Sample hobby. Songs learned slowly, mostly for the room they are played in.",
-    story: [
-      "This entry is a stand-in for music. Replace it with the instrument, the choir, or the records you would rather talk about.",
-      "Keep the claim modest unless you perform. A portfolio hobby reads well when it sounds practiced, not advertised.",
+    slug: "food-and-coffee",
+    title: "Food & Coffee",
+    cadence: "New dishes and coffee",
+    summary: "Always up for trying new foods and desserts, and a coffee lover.",
+    details: [],
+    image: "/images/hobby-food.jpg",
+    imageAlt: "Bowls of fried food, meatballs in sauce, and calamari on a restaurant table",
+    imageRatio: "3 / 4",
+  },
+  {
+    slug: "sports",
+    title: "Sports",
+    cadence: "Chivas, Chiefs, Lakers, Dodgers",
+    summary: "Passionate sports fan.",
+    details: [
+      "Soccer: Chivas",
+      "NFL: Kansas City Chiefs",
+      "NBA: Los Angeles Lakers",
+      "MLB: Los Angeles Dodgers",
     ],
-    image: "/images/hobby-strings.svg",
-    imageAlt: "Sample illustration of a guitar body and long strings",
+    image: "/images/hobby-sports.jpg",
+    imageAlt: "Illustration of a ball on a simple field",
   },
 ];
 

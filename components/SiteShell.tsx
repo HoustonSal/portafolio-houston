@@ -25,10 +25,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <main id="content">{children}</main>
           <footer className="site-footer">
             <p>
-              Sample content. Edit <code>content/portfolio.ts</code> and the files in{" "}
-              <code>public/images</code>.
-            </p>
-            <p>
               © {new Date().getFullYear()} {profile.name}
             </p>
           </footer>

@@ -16,7 +16,12 @@ export function HobbySpotlight({ hobbies }: { hobbies: Hobby[] }) {
   return (
     <div className="hobby-stage">
       <div>
-        <SampleFigure src={active.image} alt={active.imageAlt} ratio="4 / 3" />
+        <SampleFigure
+          src={active.image}
+          alt={active.imageAlt}
+          ratio={active.imageRatio ?? "4 / 3"}
+          narrow={active.imageRatio === "3 / 4"}
+        />
         <h2 className="cluster">{active.title}</h2>
         <p className="lede cluster">{active.summary}</p>
         <Link className="text-link" href={`/hobbies/${active.slug}`}>

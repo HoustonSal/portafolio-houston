@@ -5,14 +5,13 @@ import { education } from "@/content/portfolio";
 
 export const metadata: Metadata = {
   title: "Bachelor's degree",
-  description: `${education.degree} in ${education.field} at ${education.school}. Sample education page.`,
+  description: `${education.degree} in ${education.field} at ${education.school}.`,
 };
 
 export default function EducationPage() {
   return (
     <>
       <PageHeader
-        index="04"
         kicker="Bachelor's degree"
         title={
           <>
@@ -30,7 +29,7 @@ export default function EducationPage() {
         <SampleFigure
           src={education.image}
           alt={education.imageAlt}
-          caption="Sample campus illustration"
+          caption="Campus illustration"
           ratio="3 / 2"
         />
       </div>
@@ -58,26 +57,7 @@ export default function EducationPage() {
             {education.start} — {education.end}
           </dd>
         </div>
-        <div>
-          <dt>GPA</dt>
-          <dd>{education.gpa}</dd>
-        </div>
       </dl>
-
-      <section className="section-block split">
-        <div>
-          <h2>Coursework</h2>
-          <ul className="course-list">
-            {education.coursework.map((course) => (
-              <li key={course}>{course}</li>
-            ))}
-          </ul>
-        </div>
-        <blockquote>
-          <p className="thesis">“{education.thesis}”</p>
-          <p>{education.thesisNote}</p>
-        </blockquote>
-      </section>
     </>
   );
 }

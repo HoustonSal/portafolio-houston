@@ -65,7 +65,7 @@ export default async function ExperienceDetailPage({ params }: PageProps) {
         </div>
       </dl>
       <div className="section-block">
-        <SampleFigure src={role.image} alt={role.imageAlt} caption="Sample illustration" />
+        <SampleFigure src={role.image} alt={role.imageAlt} />
       </div>
       <div className="case-layout section-block">
         <div className="case-copy prose">

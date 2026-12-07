@@ -5,21 +5,20 @@ import { experience } from "@/content/portfolio";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "Sample work experience for a full-stack developer.",
+  description: "Work experience at Tata Consultancy Services and Ordering.",
 };
 
 export default function ExperiencePage() {
   return (
     <>
       <PageHeader
-        index="02"
         kicker="Experience"
         title={
           <>
             Work, in the order <em>it happened.</em>
           </>
         }
-        lede="Four sample roles. Filter by focus, then open a role for the longer note. Replace every entry in the content file."
+        lede="Three roles at Tata Consultancy Services and Ordering. Filter by focus, then open a role for the longer note."
       />
       <ExperienceBrowser roles={experience} />
     </>

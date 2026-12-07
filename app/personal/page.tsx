@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { SampleFigure } from "@/components/SampleFigure";
-import { about, facts, profile, skillGroups } from "@/content/portfolio";
+import Link from "next/link";
+import { about, facts, hobbies, profile, skillGroups } from "@/content/portfolio";
 
 export const metadata: Metadata = {
   title: "Personal",
-  description: "Sample personal information, skills, and contact details.",
+  description: "Contact details, languages, and skills for Houston Salgado.",
 };
 
 function FactValue({ label, value }: { label: string; value: string }) {
@@ -22,14 +23,13 @@ export default function PersonalPage() {
   return (
     <>
       <PageHeader
-        index="01"
         kicker="Personal"
         title={
           <>
             A person, not only <em>a stack.</em>
           </>
         }
-        lede="Sample personal page. Replace the portrait, the facts, and the three biography paragraphs with your own."
+        lede="Contact details, languages, the work I do from Guadalajara, and what I do away from it."
       />
       <div className="portrait-grid">
         <div>
@@ -61,7 +61,7 @@ export default function PersonalPage() {
           <SampleFigure
             src={profile.portrait}
             alt={profile.portraitAlt}
-            caption="Sample portrait"
+            caption="Snowboarding"
             ratio="4 / 5"
           />
           <ul className="pills cluster">
@@ -77,8 +77,8 @@ export default function PersonalPage() {
       </div>
 
       <section className="section-block">
-        <h2>Skills to replace</h2>
-        <p className="lede">Grouped so you can edit a list without touching the layout.</p>
+        <h2>Skills</h2>
+        <p className="lede">Frontend, backend, and the tools I use on the job.</p>
         <div className="skill-grid">
           {skillGroups.map((group) => (
             <article className="skill-card" key={group.title}>
@@ -88,6 +88,28 @@ export default function PersonalPage() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-block">
+        <h2>Away from work</h2>
+        <p className="lede">Travel, the outdoors, games, food, and the teams I follow.</p>
+        <div className="skill-grid">
+          {hobbies.map((hobby) => (
+            <article className="skill-card" key={hobby.slug}>
+              <h3>
+                <Link href={`/hobbies/${hobby.slug}`}>{hobby.title}</Link>
+              </h3>
+              <p>{hobby.summary}</p>
+              {hobby.details.length > 0 ? (
+                <ul className="detail-list">
+                  {hobby.details.map((line) => (
+                    <li key={line}>{line}</li>
+                  ))}
+                </ul>
+              ) : null}
             </article>
           ))}
         </div>

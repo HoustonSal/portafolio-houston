@@ -5,21 +5,20 @@ import { certificates } from "@/content/portfolio";
 
 export const metadata: Metadata = {
   title: "Certificates",
-  description: "Sample certificates and course credentials.",
+  description: "Course certificates and skill badges.",
 };
 
 export default function CertificatesPage() {
   return (
     <>
       <PageHeader
-        index="03"
         kicker="Certificates"
         title={
           <>
             Credentials worth <em>keeping.</em>
           </>
         }
-        lede="Sample certificates with fake ids. Filter by category or search the title, issuer, and skills."
+        lede="Course certificates and one Google Cloud skill badge. Filter by category or search the title, issuer, and skills."
       />
       <CertificateBrowser items={certificates} />
     </>
